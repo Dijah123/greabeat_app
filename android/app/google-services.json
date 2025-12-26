@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "466022085837",
+    "project_id": "grabeat-d49dd",
+    "storage_bucket": "grabeat-d49dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466022085837:android:4667bbfc98b76a3b702584",
+        "android_client_info": {
+          "package_name": "com.example.grabeat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8a-G6_kU_fVdaZLxN8P_94mfdvaYn5U0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
